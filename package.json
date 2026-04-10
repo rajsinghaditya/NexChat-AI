@@ -1,0 +1,13 @@
+{
+  "name": "nexchat-ai",
+  "version": "1.0.0",
+  "description": "An AI chatbot with text and image generation",
+  "main": "index.js",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
